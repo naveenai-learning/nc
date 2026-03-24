@@ -1,0 +1,17 @@
+node_modules/
+package-lock.json
+*.pyc
+__pycache__/
+venv/
+.env
+.env.local
+build/
+dist/
+*.zip
+.vscode/
+.DS_Store
+*.log
+.aws/
+coverage/
+.pytest_cache/
+htmlcov/
